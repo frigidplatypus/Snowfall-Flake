@@ -129,8 +129,8 @@
       url = "git+https://git.fluffy-rooster.ts.net/FRGD/go-to-sleep";
     };
 
-    wimpysworld-nix-packages = {
-      url = "github:wimpysworld/nix-packages";
+    tailor = {
+      url = "github:wimpysworld/tailor";
       inputs.nixpkgs.follows = "nixpkgs";
     };
 
