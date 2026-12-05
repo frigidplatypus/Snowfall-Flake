@@ -853,11 +853,11 @@
         "systems": "systems_3"
       },
       "locked": {
-        "lastModified": 1794326209,
-        "narHash": "sha256-X5fYBAIoROVXgWy44zvESG9FX2S9stXqfc04BncyQUY=",
+        "lastModified": 1795737513,
+        "narHash": "sha256-BzWU0QXh/gdtSMFNGqlEhPislTIR06rynbHNfjTE/rk=",
         "owner": "tailscale",
         "repo": "golink",
-        "rev": "d4c752ba2a71793dd8035a5b23746f2c97831c89",
+        "rev": "9f64a6d46c772b056e0c41eb2d143d69c7957757",
         "type": "github"
       },
       "original": {
@@ -2811,26 +2811,6 @@
       "original": {
         "owner": "shazow",
         "repo": "wifitui",
-        "type": "github"
-      }
-    },
-    "wimpysworld-nix-packages": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795045851,
-        "narHash": "sha256-li9x3O483f3HzdVsRvjiGZx0TNY6L1CmoutBpPBht5A=",
-        "owner": "wimpysworld",
-        "repo": "nix-packages",
-        "rev": "a9ca7d38e1d381f1b671a89d2d6ebd7e8cced6c5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "wimpysworld",
-        "repo": "nix-packages",
         "type": "github"
       }
     },
