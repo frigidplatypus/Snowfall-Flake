@@ -2354,11 +2354,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795563843,
-        "narHash": "sha256-FCznlPHPVeY07EAQvAdlxQZcsz/uca54vgIwvQSZmkA=",
+        "lastModified": 1795837451,
+        "narHash": "sha256-0sOFL9Jm8LO9N2O1kp1pfhhrkIeN01qfA+8MajV4dew=",
         "owner": "CodeWithCJ",
         "repo": "SparkyFitness",
-        "rev": "aa18ca30116d4225d48ef207e2bd9c3d3e8c9ae3",
+        "rev": "b9b882397394a1cc0179b3952977a201b279a23b",
         "type": "github"
       },
       "original": {
@@ -2811,26 +2811,6 @@
       "original": {
         "owner": "shazow",
         "repo": "wifitui",
-        "type": "github"
-      }
-    },
-    "wimpysworld-nix-packages": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795045851,
-        "narHash": "sha256-li9x3O483f3HzdVsRvjiGZx0TNY6L1CmoutBpPBht5A=",
-        "owner": "wimpysworld",
-        "repo": "nix-packages",
-        "rev": "a9ca7d38e1d381f1b671a89d2d6ebd7e8cced6c5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "wimpysworld",
-        "repo": "nix-packages",
         "type": "github"
       }
     },
