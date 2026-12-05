@@ -2002,11 +2002,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795548240,
-        "narHash": "sha256-/zUc5LGD0NvYLtCt8pgYNOPTjoW92ozTu4L2vehFoLk=",
+        "lastModified": 1795796011,
+        "narHash": "sha256-6eDMNxKglKVNlQfoWNGNSfxVLM7pLBRDKFHuH4o6nuk=",
         "owner": "outlmd",
         "repo": "outl",
-        "rev": "4a12760c58b13a36a74f27d0ffe9268f894771ac",
+        "rev": "3f1127ed653fbc1e09e253b43175c2db2eecc018",
         "type": "github"
       },
       "original": {
@@ -2811,26 +2811,6 @@
       "original": {
         "owner": "shazow",
         "repo": "wifitui",
-        "type": "github"
-      }
-    },
-    "wimpysworld-nix-packages": {
-      "inputs": {
-        "nixpkgs": [
-          "nixpkgs"
-        ]
-      },
-      "locked": {
-        "lastModified": 1795045851,
-        "narHash": "sha256-li9x3O483f3HzdVsRvjiGZx0TNY6L1CmoutBpPBht5A=",
-        "owner": "wimpysworld",
-        "repo": "nix-packages",
-        "rev": "a9ca7d38e1d381f1b671a89d2d6ebd7e8cced6c5",
-        "type": "github"
-      },
-      "original": {
-        "owner": "wimpysworld",
-        "repo": "nix-packages",
         "type": "github"
       }
     },
