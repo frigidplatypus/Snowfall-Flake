@@ -31,10 +31,10 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v5
+        uses: actions/checkout@v7
 
       - name: Install Nix
-        uses: cachix/install-nix-action@v31
+        uses: cachix/install-nix-action@v32
 
       - name: Set up Cachix
         uses: cachix/cachix-action@v17
@@ -69,7 +69,7 @@ jobs:
 
       - name: Open flake update PR
         if: github.event_name != 'push'
-        uses: peter-evans/create-pull-request@v8.1.1
+        uses: peter-evans/create-pull-request@v8.1.3
         with:
           branch: automation/update-surface-kernel
           title: Update Surface kernel inputs
