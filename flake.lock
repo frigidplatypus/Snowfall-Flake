@@ -2407,11 +2407,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1795825701,
-        "narHash": "sha256-n6RdHcpv4XjjdDF/ErBNE/McHQlzk4+ffsIcFKmIJd0=",
+        "lastModified": 1796411796,
+        "narHash": "sha256-YjQfewpgBRQMRL3BhSiyaxs5RXF+lYycCZNhvOazVfE=",
         "owner": "wimpysworld",
         "repo": "tailor",
-        "rev": "9432dffbf6619a479cf1f33e762f0e24175cca41",
+        "rev": "88101caf2db59635b43a78ce62d63362e1ad14ab",
         "type": "github"
       },
       "original": {
@@ -2556,22 +2556,6 @@
       "original": {
         "owner": "shazow",
         "repo": "wifitui",
-        "type": "github"
-      }
-    },
-    "wordcraft-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794440289,
-        "narHash": "sha256-n8BQIiX6C3D8pd8pil/reM/ffSW+cPEsI/OuQSUrYus=",
-        "owner": "storytold",
-        "repo": "wordcraft",
-        "rev": "079f478bd85df7bcc567e3bafa7d7219096f9c3c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "storytold",
-        "repo": "wordcraft",
         "type": "github"
       }
     }
