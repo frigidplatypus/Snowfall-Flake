@@ -49,7 +49,7 @@ in
         (writeShellScriptBin "fs" ''
           #!/bin/bash
           ${figlet}/bin/figlet $(hostname)
-          nh os switch 
+          nh os switch "$@"
         '')
       ]
       # macOS-only scripts
