@@ -121,6 +121,13 @@
       url = "github:frigidplatypus/telltaledns";
     };
 
+    # Kindle highlights -> SilverBullet: fetcher + installer (bin/kindle_*),
+    # Space Lua library page, and the programs.kindle-sync home module.
+    # Source build on its own nixpkgs pin.
+    kindle-sync = {
+      url = "github:frigidplatypus/silverbullet-kindle-sync";
+    };
+
     outl = {
       url = "github:outlmd/outl";
     };
