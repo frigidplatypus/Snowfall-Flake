@@ -1842,11 +1842,11 @@
         "rust-overlay": "rust-overlay"
       },
       "locked": {
-        "lastModified": 1795796011,
-        "narHash": "sha256-6eDMNxKglKVNlQfoWNGNSfxVLM7pLBRDKFHuH4o6nuk=",
+        "lastModified": 1796395175,
+        "narHash": "sha256-j26WQj2AVxKlteoTXLyvp3HCyP5stJvJJGL1L6zDRKI=",
         "owner": "outlmd",
         "repo": "outl",
-        "rev": "3f1127ed653fbc1e09e253b43175c2db2eecc018",
+        "rev": "e09c20f09af4e9318d04972f46495ebf4468e167",
         "type": "github"
       },
       "original": {
@@ -2556,22 +2556,6 @@
       "original": {
         "owner": "shazow",
         "repo": "wifitui",
-        "type": "github"
-      }
-    },
-    "wordcraft-src": {
-      "flake": false,
-      "locked": {
-        "lastModified": 1794440289,
-        "narHash": "sha256-n8BQIiX6C3D8pd8pil/reM/ffSW+cPEsI/OuQSUrYus=",
-        "owner": "storytold",
-        "repo": "wordcraft",
-        "rev": "079f478bd85df7bcc567e3bafa7d7219096f9c3c",
-        "type": "github"
-      },
-      "original": {
-        "owner": "storytold",
-        "repo": "wordcraft",
         "type": "github"
       }
     }
