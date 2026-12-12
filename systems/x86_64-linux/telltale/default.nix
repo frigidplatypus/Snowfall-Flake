@@ -290,6 +290,13 @@ with lib.frgd;
           rules = [ "api.qwant.com" ];
         }
         {
+          name = "startpage";
+          # Google proxy front-end: serves unfiltered SERPs regardless of
+          # the engine's own safe-search endpoints, same bypass class as the
+          # searxng lists
+          rules = [ "startpage.com" ];
+        }
+        {
           name = "ads-popup";
           url = "https://adguardteam.github.io/HostlistsRegistry/assets/filter_59.txt";
         }
@@ -331,6 +338,7 @@ with lib.frgd;
             "security-phish"
             "security-antimalware"
             "qwant-api"
+            "startpage"
             "ads-popup"
             "ads-hosts"
             "ads-push"
