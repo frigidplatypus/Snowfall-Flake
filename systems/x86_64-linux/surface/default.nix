@@ -122,7 +122,11 @@ with lib.frgd;
     in
     lp.linuxPackage {
       inherit kernelPatches version;
-      src = pkgs.linux_6_18.src;
+      # Keep source aligned with the linux-surface patch set; nixpkgs source moves independently.
+      src = pkgs.fetchurl {
+        url = "https://cdn.kernel.org/pub/linux/kernel/v6.x/linux-${version}.tar.xz";
+        hash = "sha256-PC9E72rMAhp61ETZoubsHvSI/wk2h5PQAEpggPadYh4=";
+      };
       ignoreConfigErrors = true;
     }
   );
