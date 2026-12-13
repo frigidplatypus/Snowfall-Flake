@@ -184,6 +184,10 @@ with lib.frgd;
     gamescope
     heroic
     gamemode
+    openssl
+    calibre
+    libreoffice
+    collabora-desktop
   ];
 
   frgd = {
