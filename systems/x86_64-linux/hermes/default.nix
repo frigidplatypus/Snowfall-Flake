@@ -95,13 +95,15 @@ with lib.frgd;
     # they all fall back to model.default, so a bare model with no provider
     # resolves through the auth pool (openrouter) and a web "chat window"
     # spawns an empty-model TUI session that restore_policy rejects as
-    # storage_unavailable. OpenCode Go is a built-in provider; the key comes
-    # from monty_env (OPENCODE_GO_API_KEY) at runtime, so no secret is
-    # committed here.
+    # storage_unavailable. Yolo-Auto is wired as a custom OpenAI-compatible
+    # provider; the key comes from monty_env (YOLO_AUTO_API_KEY) at runtime, so
+    # no secret is committed here.
     settings.model = {
-      provider = "opencode-go";
-      default = "gpt-6-luna";
-      context_length = 1050000;
+      provider = "custom";
+      base_url = "https://yolo-auto.com/v1";
+      default = "qwen3.8-27b";
+      api_key_env = "YOLO_AUTO_API_KEY";
+      context_length = 131072;
     };
     environmentFiles = [
       config.sops.secrets.monty_env.path
