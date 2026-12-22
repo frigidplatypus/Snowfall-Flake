@@ -79,6 +79,7 @@ in
 
   environment.systemPackages = with pkgs; [
     outl
+    inputs.paperless-cli.packages.${pkgs.stdenv.hostPlatform.system}.default
     # System tools for agent effectiveness
     go
     python3
