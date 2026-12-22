@@ -132,6 +132,14 @@
       url = "github:outlmd/outl";
     };
 
+    paperless-cli = {
+      url = "github:frigidplatypus/paperless-cli";
+    };
+
+    tether = {
+      url = "github:zackb/tether";
+    };
+
     go-to-sleep = {
       url = "git+https://git.fluffy-rooster.ts.net/FRGD/go-to-sleep";
     };
