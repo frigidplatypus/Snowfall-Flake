@@ -23,6 +23,7 @@ with lib.frgd;
   ];
 
   imports = [
+    inputs.tether.nixosModules.default
     ./hardware.nix
     ./disko.nix
   ];
@@ -136,6 +137,21 @@ with lib.frgd;
   hardware.keyboard.qmk.enable = true;
   hardware.bluetooth.enable = true; # enables support for Bluetooth
   hardware.bluetooth.powerOnBoot = true;
+
+  programs.tether = {
+    enable = true;
+    service.enable = true;
+    wifi = {
+      enable = true;
+      openFirewall = true;
+    };
+    bluetooth = {
+      enable = true;
+      adapters = [ "hci0" ];
+    };
+    extensions = [ "firefox" "chromium" ];
+  };
+
   services.flatpak.enable = true;
   services.gvfs.enable = true;
   services.zram-generator = enabled;
