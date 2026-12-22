@@ -8,6 +8,7 @@ with lib;
 with lib.frgd;
 {
   imports = [
+    inputs.tether.nixosModules.default
     # Include the results of the hardware scan.
     ./hardware.nix
   ];
@@ -18,6 +19,21 @@ with lib.frgd;
   services.blueman.enable = true;
   hardware.bluetooth.enable = true; # enables support for Bluetooth
   hardware.bluetooth.powerOnBoot = true;
+
+  programs.tether = {
+    enable = true;
+    service.enable = true;
+    wifi = {
+      enable = true;
+      openFirewall = true;
+    };
+    bluetooth = {
+      enable = true;
+      adapters = [ "hci0" ];
+    };
+    extensions = [ "firefox" "chromium" ];
+  };
+
   services.flatpak.enable = true;
 
   security.rtkit.enable = true;
