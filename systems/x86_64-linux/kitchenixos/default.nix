@@ -105,7 +105,7 @@ with lib.frgd;
       desktop = {
         enable = true;
         # cosmic = true;
-        gnome = true;
+        plasma = true;
       };
     };
   };
