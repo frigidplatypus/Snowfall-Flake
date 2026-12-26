@@ -1290,11 +1290,11 @@
         "nixpkgs": "nixpkgs_17"
       },
       "locked": {
-        "lastModified": 1797081500,
-        "narHash": "sha256-9IrIkP24q8lL2Qz/8d5hYRzlhDS9XdkPXGpvbwTc368=",
+        "lastModified": 1797605755,
+        "narHash": "sha256-sQsXieff+lcXZtK55+t2BGFEtMIvhCypvmMouakO6WA=",
         "owner": "NixOS",
         "repo": "nixos-hardware",
-        "rev": "30df15cf202a5afb53eb10139ae6b8dc7ab2c920",
+        "rev": "85778ec11ec204d5066509217ac136b1dbb41af3",
         "type": "github"
       },
       "original": {
