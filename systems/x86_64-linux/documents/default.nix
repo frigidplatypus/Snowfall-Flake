@@ -6,49 +6,23 @@
 }:
 with lib;
 with lib.frgd;
-let
-  oidcConfig = {
-    # Base OIDC configuration for openid_connect provider
-    baseConfig = {
-      SCOPE = [
-        "openid"
-        "profile"
-        "email"
-      ];
-      OAUTH_PKCE_ENABLED = true;
-    };
-
-    # Tailscale IDP provider configuration
-    providers = {
-      tsidp = {
-        name = "Login with Tailscale";
-        clientId = "tsidp"; # Referenced by environment variable TSIDP_CLIENT_ID
-        clientSecret = "tsidp"; # Referenced by environment variable TSIDP_CLIENT_SECRET
-        serverUrl = "${tsidpUrl}/.well-known/openid-configuration";
-      };
-      # Add more providers here as needed
-    };
-  };
-
-  # Function to build the final OIDC providers structure according to Paperless-ngx docs
-  buildOidcProvidersData = providers: {
-    openid_connect = oidcConfig.baseConfig // {
-      APPS = mapAttrsToList (providerId: providerConfig: {
-        provider_id = providerId;
-        name = providerConfig.name;
-        client_id = providerConfig.clientId;
-        secret = providerConfig.clientSecret;
-        settings = {
-          server_url = providerConfig.serverUrl;
-        };
-      }) providers;
-    };
-  };
-in
 {
   imports = [
     (modulesPath + "/virtualisation/proxmox-lxc.nix")
   ];
+
+  # Keep OIDC client credentials out of the Nix store. This file is also sourced by paperless-manage.
+  sops.secrets.paperless_tsidp_provider_env = {
+    owner = config.services.paperless.user;
+    group = config.services.paperless.group;
+    mode = "0400";
+    restartUnits = [
+      "paperless-consumer.service"
+      "paperless-scheduler.service"
+      "paperless-task-queue.service"
+      "paperless-web.service"
+    ];
+  };
 
   services.caddy = {
     enable = true;
@@ -76,6 +50,7 @@ in
   services.paperless = {
     enable = true;
     passwordFile = config.sops.secrets.justin_password.path;
+    environmentFile = config.sops.secrets.paperless_tsidp_provider_env.path;
     domain = "documents.${tailnet}";
     settings = {
       PAPERLESS_URL = "https://documents.${tailnet}";
@@ -90,9 +65,6 @@ in
 
       # Site ID required by django-allauth
       PAPERLESS_SITE_ID = 1;
-
-      # Build OIDC configuration with proper secret handling
-      PAPERLESS_SOCIALACCOUNT_PROVIDERS = builtins.toJSON (buildOidcProvidersData oidcConfig.providers);
 
       # OIDC user signup settings according to Paperless-ngx docs
       PAPERLESS_SOCIALACCOUNT_AUTO_SIGNUP = "true";
