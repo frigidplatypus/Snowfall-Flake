@@ -23,10 +23,6 @@ with lib.frgd;
     enable = true;
     caddyEnvironmentFile = config.sops.secrets.tailscale_caddy_env.path;
     hosts = {
-      dns = {
-        hostname = "dns.${tailnet}";
-        backendAddress = "http://127.0.0.1:3000";
-      };
 
       imessage = {
         hostname = "imessage.frgd.us";
@@ -41,13 +37,7 @@ with lib.frgd;
   };
   networking.firewall.enable = false;
   services.resolved = disabled;
-  services = {
-    adguardhome = {
-      enable = true;
-      mutableSettings = true;
-      allowDHCP = true;
-    };
-  };
+  services.adguardhome.enable = false;
 
   # ACME certs are now created automatically by `services.caddyProxy` for `*.frgd.us` hosts.
 
