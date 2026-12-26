@@ -770,11 +770,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1797233897,
-        "narHash": "sha256-PssJk5LZsrO4bYG/tFnvt9VKgR+hZmV9kboTeRM631Q=",
+        "lastModified": 1797360023,
+        "narHash": "sha256-S287WqQ4BK9j/mSKvOs9ACKZkhstHDbtqV/TMJ4+QAA=",
         "owner": "nesquena",
         "repo": "hermes-webui",
-        "rev": "abf27bf75161a79637503363bc3ce1981ad80b43",
+        "rev": "41540084f4a06ccd90fc48131e47bdaa030ce0e7",
         "type": "github"
       },
       "original": {
