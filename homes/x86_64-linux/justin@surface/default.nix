@@ -323,7 +323,7 @@ with lib.frgd;
   };
 
   home.packages = with pkgs; [
-    spec-kit
+    # spec-kit
     gparted
     kdePackages.partitionmanager
     brightnessctl

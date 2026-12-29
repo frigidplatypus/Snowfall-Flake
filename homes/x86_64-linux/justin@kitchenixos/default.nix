@@ -1,7 +1,8 @@
-{ lib, ... }:
+{ lib, pkgs, ... }:
 with lib;
 with lib.frgd;
 {
+  home.packages = [ pkgs.aerion ];
 
   frgd = {
     user = {

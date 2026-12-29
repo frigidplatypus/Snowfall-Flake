@@ -8,7 +8,14 @@ with lib.frgd;
   ];
 
   environment.systemPackages = with pkgs; [
-    fclones
+    (fclones.overrideAttrs (old: {
+      # The build sandbox lacks xattr support and fails the HDD-order fixture.
+      checkFlags = old.checkFlags ++ [
+        "--skip=reflink::test::test_reflink_command_fills_file_with_content_not_ioctl_linux"
+        "--skip=reflink::test::test_reflink_command_works_with_files_too_large_anyos"
+        "--skip=group::test::test_rehash_processes_files_in_location_order_on_hdd"
+      ];
+    }))
   ];
 
   networking = {
@@ -49,7 +56,16 @@ with lib.frgd;
   services = {
     zfs.autoScrub = enabled;
     nfs.server.enable = true;
+    immich = {
+      enable = true;
+      mediaLocation = "/storage/immich";
+      host = "127.0.0.1";
+      settings.server.externalDomain = "https://photos.${tailnet}";
+    };
   };
+  systemd.tmpfiles.rules = [ "d /storage/immich 0700 immich immich -" ];
+  # Gunicorn stores its control socket under HOME; /var/empty is not writable.
+  systemd.services.immich-machine-learning.environment.HOME = "/var/cache/immich";
   networking.firewall.enable = false;
   frgd = {
     nix = enabled;

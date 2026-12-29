@@ -17,10 +17,11 @@ with lib.frgd;
 
     cli-apps = {
       ai-tools = enabled;
+      opencode = disabled;
       fish = enabled;
       neovim = enabled;
       home-manager = enabled;
-      ranger = enabled;
+      ranger = disabled;
       tmux = enabled;
       yazi = enabled;
     };
