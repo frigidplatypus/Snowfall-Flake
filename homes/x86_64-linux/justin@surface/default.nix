@@ -340,6 +340,7 @@ with lib.frgd;
     omp
     nodejs
     dusklight
+    aerion
   ];
 
   programs.outl = {
